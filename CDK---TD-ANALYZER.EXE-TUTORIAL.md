@@ -1,5 +1,5 @@
 CDK TUTORIAL - demo of analyzing/parsing major code sections of a TD application.  
-
+http://www.jeffluther.net/TD/td-analyzer.htm
 Includes a text file, showing the mapping between the appl. outline sections and the corresponding CDK class and function.  
 
 Also shows how to display comments in Parameters & other section items at runtime. 
